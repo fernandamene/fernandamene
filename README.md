@@ -31,6 +31,6 @@ QA Engineer with experience in manual and automated testing for Web, API, and en
         <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/fernanda-mene/" />
     </a>
     <a href="mailto:fernandamene@outlook.com">
-        <img src="https://img.shields.io/badge/-Hotmail-0072C6?style=flat-square&logo=microsoft-outlook&logoColor=white&link=mailto:fernandamene@outlook.com" />
+        <img src="https://img.shields.io/badge/-Outlook-0072C6?style=flat-square&logo=microsoft-outlook&logoColor=white&link=mailto:fernandamene@outlook.com" />
     </a>
 </p>
