@@ -1,9 +1,5 @@
-<img width="4032" height="2212" alt="image" src="https://github.com/user-attachments/assets/cc09f9ae-351c-4b7d-802c-a14676931ba1" /><img width="4032" height="2212" alt="image" src="https://github.com/user-attachments/assets/fdab2de1-f4e4-4bc4-b34a-25d90b6e66a7" /><p align="center">
-  Hi there, I'm Fernanda Mene
-</p>
 <p align="center">
-  <samp><i>QA professional automating the future, one test at a time.</i></samp><br>
-  <samp><b>⚡ </b></samp>
+  Hi, I'm Fernanda Mene 👋
 </p>
 
 ## 👩‍💻 About Me
